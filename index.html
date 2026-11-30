@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>E-Docu Sign</title>
+<meta name="description" content="Create a document, state the signatures you need, and send one signing link per signer.">
+<link rel="stylesheet" href="styles.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#/">E-Docu Sign</a>
+  <nav><a href="#/">Admin console</a></nav>
+</header>
+<main id="app" class="wrap"><p class="muted">Loading...</p></main>
+<div id="modal-root"></div>
+<div id="toast" class="toast" hidden></div>
+<script>
+  if (window.pdfjsLib) {
+    pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+  }
+</script>
+<script src="app.js"></script>
+</body>
+</html>
